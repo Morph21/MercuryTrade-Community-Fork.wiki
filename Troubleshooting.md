@@ -1,3 +1,9 @@
+**Problem**: Windowss not showing
+
+**Fix**: Set mode in POE display settings to "Windowed Fullscreen" or "Windowed"
+<hr/>
+
+
 **Problem**: Buttons don't work (if you use poe trade macro)
 
 **Fix**: Uncheck "Put tooltip results on clipboard" in the iteminfo tab in poe trade macro.
