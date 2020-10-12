@@ -2,6 +2,7 @@
 
 **Fix**: Uncheck "Put tooltip results on clipboard" in the iteminfo tab in poe trade macro.
 <hr/>
+
 **Problem**: Mercury don't want to run and creates many of crash report files.
 
 **Fix**: Switch-off RivaTune app
@@ -16,6 +17,7 @@
 
 **Fix**: Go to %userprofile%/appdata/local and delete MercuryTrade folder.
 <hr>
+
 **Problem**: My Notification panel is too small!
 
 **Fix**: First off you can widen it just by dragging its right edge. You can also scale it bigger by clicking on a related taskbar button - Scalability.
