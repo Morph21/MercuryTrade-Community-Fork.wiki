@@ -20,6 +20,7 @@ Building jar is simple, here are required steps to do so:
 5. To run .jar file just type in cmd "java -jar MercuryTrade.jar" while inside "app/target" folder.
 
 **Additional step if you want to build mercury trade up to .exe file**
+
 6. move your .jar file to MercuryTrade/release_files folder
 7. run Launch4j program
 8. press "open configuration and or import" button (folder icon)
