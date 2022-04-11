@@ -5,6 +5,7 @@ First you need to download and install few things
 3. Download and Install maven (this is build tool for java) on windows you just need to download zip, unpack it and add maven/bin folder to your Path variable
 
 **Additional step if you want to build mercury trade up to .exe file**
+
 4. Download and install "Launch4j" (it's java application which will make .exe file from .jar file) 
 
 now you should be able to call from cmd:
