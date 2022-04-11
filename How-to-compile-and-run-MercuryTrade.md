@@ -12,7 +12,17 @@ now you should be able to call from cmd:
 1. mvn -version
 2. java -version
 
-Building jar is simple, here are required steps to do so:
+**Automatic build**
+
+1. Go into MercuryTrade repository folder
+2. run build_mercury.bat (double click it)
+3. Wait for a bit and .jar and .exe files would be builded inside release_files folder
+
+You can also run build_mercury_wit_zip.bat it will also compress MercuryTrade to release ready zip files
+
+
+**Building jar manually**
+
 1. open cmd
 2. navigate to main folder of MercuryTrade repository it should have folders app-core, app-local-updater, etc. inside
 3. type command "mvn clean package" and press enter
