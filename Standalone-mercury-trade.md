@@ -7,7 +7,6 @@ Here is a content of that file which was added into release files back in versio
 
 
 ```
-
 ###################################################
 ##### MercuryTrade initialization config file #####
 ###################################################
